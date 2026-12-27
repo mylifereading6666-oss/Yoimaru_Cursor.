@@ -4,6 +4,10 @@
 
 Yoimaru Cursor の配布ページです。
 
+## カーソルの動作プレビュー
+
+![Yoimaru Cursor animation](./cursor_animation.gif)
+
 ## ダウンロード
 
 **[最新版をダウンロード（Yoimaru_Cursor.zip）](https://github.com/mylifereading6666-oss/Yoimaru_Cursor./releases/latest/download/Yoimaru_Cursor.zip)**
