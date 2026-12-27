@@ -10,7 +10,7 @@ Yoimaru Cursor の配布ページです。
 
 ## ダウンロード
 
-**[最新版をダウンロード（Yoimaru_Cursor.zip）](https://github.com/mylifereading6666-oss/Yoimaru_Cursor./releases/latest/download/Yoimaru_Cursor.zip)**
+**[最新版をダウンロード（Yoimaru_Cursor.zip）](https://github.com/mylifereading6666-oss/Yoimaru_Cursor./raw/refs/heads/main/Yoimaru_Cursor.zip)**
 
 過去のバージョンや更新内容は [Releases](https://github.com/mylifereading6666-oss/Yoimaru_Cursor./releases) から確認できます。
 
